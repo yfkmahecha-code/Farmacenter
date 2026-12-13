@@ -1,0 +1,15 @@
+PASOS PARA COPIAR EN DISCO LOCAL C: Y EJECUTAR:
+
+1. Extrae la carpeta 'Farmacenter_Entrega' directamente en C:\ para que quede en:
+   C:\Farmacenter_Entrega\FarmacenterWeb
+2. Abre MySQL Workbench y ejecuta el archivo C:\Farmacenter_Entrega\farmacenter_db.sql
+3. En Apache NetBeans:
+   - Cierra cualquier proyecto abierto.
+   - File > Open Project > abre C:\Farmacenter_Entrega\FarmacenterWeb
+   - Clic derecho en FarmacenterWeb > Properties:
+     * En Run: selecciona tu Apache Tomcat 9.
+     * En Libraries > Classpath (+): selecciona tu archivo mysql-connector-j.jar.
+4. Clic derecho en FarmacenterWeb > Clean and Build, y luego Run.
+5. Ingresa con:
+   Correo: admin@farmacenter.com
+   Contraseña: Admin123*
